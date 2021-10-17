@@ -16,7 +16,7 @@ My goal from using this data set is to create a classification algorithm that wo
  
 This type of data is beneficial to help determine which picture best represents a word that can be used to promote a business or individual ad on their webpage, biography, business cards, etc. 
 
-## Data
+## Data Set
 The image descriptions data set can be obtained from the website http://www.crowdflower.com/data-for-everyone. Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made. The data set is no longer available on the current website. This data set can also be download from the website https://data.world/crowdflower/image-descriptions.
 
 ## Techniques
