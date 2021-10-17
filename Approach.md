@@ -1,3 +1,4 @@
+
 # Step 1: Data Collection
 Download the data set from the website
 The image descriptions data set can be obtained from the website https://www.figure-eight.com/data-for-everyone/. Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made.
