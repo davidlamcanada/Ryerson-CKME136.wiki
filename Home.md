@@ -20,7 +20,7 @@ This type of data is beneficial to help determine which picture best represents 
 
 The dataset topic is image descriptions. This dataset consists of a set of images, matched words, and a confidence score for each matched pair. Contributors were shown pictures and words and ask to determine whether if the two pairs are relevant to each other. If they match, they are given a score. The confidence score shows how likely the contributor matched the image with the word.
 
-The image descriptions data set can be obtained from the website https://www.figure-eight.com/data-for-everyone/. Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made. The data was created by figure eight (crowd flower).  The data set is no longer available on the current website. This data set can also be download from the website https://data.world/crowdflower/image-descriptions. 
+The image descriptions dataset is download from the website https://www.figure-eight.com/data-for-everyone/. Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made. The data was created by figure eight (crowd flower).  The data set is no longer available on the current website. This data set can also be download from the website https://data.world/crowdflower/image-descriptions. 
 
 ## Techniques
 I will be researching and downloading relevant python packages to conduct a classification algorithm and showcase my research and findings.
