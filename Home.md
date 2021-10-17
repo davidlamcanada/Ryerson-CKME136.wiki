@@ -10,3 +10,15 @@ Describing an image can be extremely challenging especially if the individual wh
 In games like Pictionary or charades, we tried to give our teammates enough clues to beat the other team in the fastest time. The key is to use the least amount of words or gestures. 
 
 Everyone has their own words to describe the same image. Some companies like McDonald's have achieved the goal of getting the general public to describe them the same way. When someone thinks of the golden M or golden arches right way McDonald's comes to mind.
+
+## Problem
+My goal from using this data set is to create a classification algorithm that would be able to predict the best word and image combination. By perfecting the algorithm, we can successfully predict what most of the general public uses to describe images. 
+ 
+This type of data is beneficial to help determine which picture best represents a word that can be used to promote a business or individual ad on their webpage, biography, business cards, etc. 
+
+## Data
+The image descriptions data set can be obtained from the website http://www.crowdflower.com/data-for-everyone. Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made. The data set is no longer available on the current website. This dataset can also be download from the website https://data.world/crowdflower/image-descriptions.
+
+## Techniques
+I will be researching and downloading relevant python packages to conduct a classification algorithm and showcase my research and findings.
+
