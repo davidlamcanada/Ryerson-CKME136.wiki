@@ -6,7 +6,7 @@ In this article, the researchers are trying to evaluate a new algorithm that des
 
 ## [Article 2 - Framing Image Description as a Ranking Task: Data, Models and Evaluation Metrics (Extended Abstract)](https://github.com/davidlamcanada/Ryerson-CKME136/blob/1e1c3292c025414b203227e3ba0cfeba76f93d3b/Articles/Article-2.pdf)
 
-In this article, the researchers are trying to evaluate a ranking type of framework with a normal framework. To figure out the effectiveness of the ranking framework they created a new dataset to perform this task. From the conclusion, the researchers note that the ranking type of framework mimics more along with human judgement compared to automatic evaluation metrics BLEU and ROUGE.
+In this article, the researchers are trying to compare a ranking-based framework vs a normal framework that use BLUE and ROUGE evaluation metrics. To determine the effectiveness of both types they created a new dataset and have both frameworks run against it.  From the conclusion, the researchers note that the ranking-based framework mimics more along with human judgement compared to automatic evaluation metrics BLEU and ROUGE.
 
 ## [Article 3 - Simple Image Description Generator Via A Linear Phrase-Based Model](https://github.com/davidlamcanada/Ryerson-CKME136/blob/1e1c3292c025414b203227e3ba0cfeba76f93d3b/Articles/Article-3.pdf)
 
