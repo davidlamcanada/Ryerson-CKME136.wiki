@@ -1,7 +1,7 @@
 # Welcome to My Capstone Project - Image Descriptions - Wiki!
 
 ## Introduction
-How does a person describe an image? They would usually describe them by highlighting one or more of its features such as color, texture, shape, motion, and location that it possesses. 
+How does a person describe an image? They would usually describe them by highlighting one or more of its features such as color, texture, shape, motion, and location that it has.
 
 There is a saying that says a picture is worth a thousand words. Thousands of words may sometimes not be enough to describe an image especially if the image captured is a huge event in a person's life. 
 
