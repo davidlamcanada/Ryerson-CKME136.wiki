@@ -1,4 +1,4 @@
-# Welcome to My Capstone Project - Image Descriptions Wiki!
+# Welcome to My Capstone Project - Image Descriptions - Wiki!
 
 ## Introduction
 How does a person describe an image? They would usually describe them by highlighting one or more of its features such as color, texture, shape, motion, and location that it possesses. 
