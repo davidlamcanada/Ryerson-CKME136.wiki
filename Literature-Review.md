@@ -10,7 +10,7 @@ In this article, the researchers are trying to compare a ranking-based framework
 
 ## [Article 3 - Simple Image Description Generator Via A Linear Phrase-Based Model](https://github.com/davidlamcanada/Ryerson-CKME136/blob/1e1c3292c025414b203227e3ba0cfeba76f93d3b/Articles/Article-3.pdf)
 
-In this article, the researchers are trying to create a simplified model to extract relevant descriptions from a given image. They found that the characteristics used to describe a given image described are usually noun phrases. The interaction between these characteristics is the prepositional phrase and verb phrases. Thus, they would train a model to predict the possible phrases for a given image. The results closely align with the human agreement score. The results supply promise to the researchers, and they plan in the future to apply this model to other datasets.
+In this article, the researchers are trying to create a simplified model to extract relevant descriptions from a given image. They found that the characteristics used to describe a given image are usually noun phrases. The interaction between these characteristics is the prepositional phrase and verb phrases. Thus, they would train a model to predict the possible phrases for a given image. They found that the results are outperforming both automatic and human evaluations. The researchers plan to refine the model further by applying the running model with more open-sourced datasets. 
 
 ## [Article 4 - Comparing Automatic Evaluation Measures for Image Description](https://github.com/davidlamcanada/Ryerson-CKME136/blob/1e1c3292c025414b203227e3ba0cfeba76f93d3b/Articles/Article-4.pdf)
 
