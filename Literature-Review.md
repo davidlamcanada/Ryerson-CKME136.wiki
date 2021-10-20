@@ -15,3 +15,5 @@ In this article, the researchers are trying to create a simplified model to extr
 ## [Article 4 - Comparing Automatic Evaluation Measures for Image Description](https://github.com/davidlamcanada/Ryerson-CKME136/blob/1e1c3292c025414b203227e3ba0cfeba76f93d3b/Articles/Article-4.pdf)
 
 In this article, the researchers are comparing the correlation between human judgement and automatic measures such as BLEU, Smoothed BLEU, TER, ROUGE-SU4, and Meteor. They used the spearman technique to calculate the correlation. From the results, they found that BLEU shows the weakest correlation with human judgement and Meteor shows the highest correlation. All the other measures fall in between. The researchers suggested using Meteor, Smoothed BLEU, or ROUGE-SU4 instead of BLEU because it shows a stronger correlation with human judgement.
+
+## [Article 5 - Image Description using Visual Dependency Representations](https://github.com/davidlamcanada/Ryerson-CKME136/blob/971d9067f7b044a8814db5521aa9ea755d7c5b86/Articles/Article-5.pdf)
