@@ -12,6 +12,30 @@
 
 <h1> Step 2: Data Exploration & Feature Selection </h1>
 
+<h2> 2.1 Reviewing Variables </h2>
+
+<h3> 1. Version 1 – Raw Data </h3>
+<p> I had selected Jupyter notebook with python coding as my main way to showcase my code, visuals, and results. Before uploading the dataset into the Jupyter notebook I attempted to check one of the image links. Upon discovery, I noticed that the link was broken and decide to proceed as Jupyter notebook may be able to pull the images. </p>
+
+<h3> 2. Version 2 – UTF-8 csv format </h3>
+<p> When I was attempting to run the CSV document on Jupyter notebook I received an error message UnicodeDecodeError which I believe has some to do with the file format so I converted the file from a CSV to a UTF-8 CSV file through the save as function on excel. </p>
+
+<h2> 2.2 Data Cleaning </h2>
+
+<h3> 3. Version 3 – Dropping Variables </h3>
+<p> <strong> Golden </strong> - variable can be dropped as this is the answer given by the researchers and not the contributors. </p>
+<p> <strong> Unit State </strong> - variable can be dropped as the study has already been finished so no need to figure out if additional judgements are needed. </p>
+<p> <strong> Last Judgement </strong> - variable can also be dropped from the data set as the time of last judgement should not affect the accuracy of the decision. </p>
+<p> <strong> Choose One Gold </strong> - variable can be dropped because we are not looking for the best pair and word combination, we are trying to mimic whether the contributors will deem the image and phrase matches. </p>
+
+<h3> 4. Version 4 – Renaming the data set variables to make it easier to understand </h3>
+<p> <strong> </strong> <strong> </strong> </p>
+<p> <strong> </strong> <strong> </strong> </p>
+<p> <strong> </strong> <strong> </strong> </p>
+<p> <strong> </strong> <strong> </strong> </p>
+<p> <strong> </strong> <strong> </strong> </p>
+<p> <strong> </strong> <strong> </strong> </p>
+
 <h1> Step 3: Feature Selection </h1>
 <p> <strong> Unit Id </strong> - is an important variable because it is used to determine each unique value in a data set. </p>
 <p> <strong> Trusted Judgment </strong> – is not as important as the 4 other variables but may be useful in determining the likeness a contributor will deem the image and pair matches. The higher the number of trusted judgements the increase likelihood of contributor confirming the pair. </p>
@@ -36,21 +60,13 @@
 
 
 
-## 2.1 Reviewing Variables
-### 1. Version 1 – Raw Data
-* I had selected Jupyter notebook with python coding as my main way to showcase my code, visuals, and results. Before uploading the dataset into the Jupyter notebook I attempted to check one of the image links. Upon discovery, I noticed that the link was broken and decide to proceed as Jupyter notebook may be able to pull the images.
 
-### 2. Version 2 – UTF-8 csv format
-* When I was attempting to run the CSV document on Jupyter notebook I received an error message UnicodeDecodeError which I believe has some to do with the file format so I converted the file from a CSV to a UTF-8 CSV file through the save as function on excel
 
-## 2.2 Data Cleaning 
-### 3. Version 3 – Dropping Variables
-* **Golden** variable can be dropped as this is the answer given by the researchers and not the contributors
-* **Unit State** variable can be dropped as the study has already been finished so no need to figure out if additional judgements are needed
-* **Last Judgement** variable can also be dropped from the data set as the time of last judgement should not affect the accuracy of the decision
-* **Choose One Gold** variable can be dropped because we are not looking for the best pair and word combination, we are trying to mimic whether the contributors will deem the image and phrase matches
 
-### 4. Version 4 – Renaming the data set variables to make it easier to understand
+
+
+
+
 * From **Unit Id** to **Unit Id** – no changes made
 * From **Trusted Judgment** to **Trusted Judgment** – no changes made 
 * From **Choose One** to **Response** – indicates the response made by a contributor
