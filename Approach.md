@@ -23,18 +23,18 @@
 <h2> 2.2 Data Cleaning </h2>
 
 <h3> 3. Version 3 – Dropping Variables </h3>
-<p> <strong> Golden </strong> - variable can be dropped as this is the answer given by the researchers and not the contributors. </p>
+<p> <strong> Golden </strong> - variable can be dropped as this is the answer given by the researchers and not the contributors </p>
 <p> <strong> Unit State </strong> - variable can be dropped as the study has already been finished so no need to figure out if additional judgements are needed. </p>
 <p> <strong> Last Judgement </strong> - variable can also be dropped from the data set as the time of last judgement should not affect the accuracy of the decision. </p>
 <p> <strong> Choose One Gold </strong> - variable can be dropped because we are not looking for the best pair and word combination, we are trying to mimic whether the contributors will deem the image and phrase matches. </p>
 
 <h3> 4. Version 4 – Renaming the data set variables to make it easier to understand </h3>
-<p> <strong> </strong> <strong> </strong> </p>
-<p> <strong> </strong> <strong> </strong> </p>
-<p> <strong> </strong> <strong> </strong> </p>
-<p> <strong> </strong> <strong> </strong> </p>
-<p> <strong> </strong> <strong> </strong> </p>
-<p> <strong> </strong> <strong> </strong> </p>
+<p> From <strong> Unit Id </strong> to <strong> Unit Id </strong> – no changes made </p>
+<p> From <strong> Trusted Judgment </strong> to <strong> Trusted Judgment </strong> – no changes made </p>
+<p> From <strong> Choose One </strong> to <strong> Response </strong> – indicates the response made by a contributor </p>
+<p> From <strong> Confidence </strong> to <strong> Confidence Score </strong> – added the word score to variable </p>
+<p> From <strong> Image </strong> to <strong> Image </strong> – no changes made </p>
+<p> From <strong> Tag </strong> to <strong> Phrases </strong> – when viewing the data set, I noticed that some of the tags were not real words some words were gibberish e.g. ‰ÛÏcarrodecombate‰Û </p>
 
 <h1> Step 3: Feature Selection </h1>
 <p> <strong> Unit Id </strong> - is an important variable because it is used to determine each unique value in a data set. </p>
@@ -52,34 +52,3 @@
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-* From **Unit Id** to **Unit Id** – no changes made
-* From **Trusted Judgment** to **Trusted Judgment** – no changes made 
-* From **Choose One** to **Response** – indicates the response made by a contributor
-* From **Confidence** to **Confidence Score** – added the word score to variable 
-* From **Image** to **Image** – no changes made
-* From **Tag** renamed to **Phrases** – when viewing the data set, I noticed that some of the tags were not real words some words were gibberish e.g. ‰ÛÏcarrodecombate‰Û
-
-
-
-
-
-
-
-
-
-
