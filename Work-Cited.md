@@ -1,3 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<head>
+<body>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+
+<body>
+<html>
+
 Vedantam, R., Lawrence Zitnick, C., & Parikh, D. (2015). Cider: Consensus-based image description evaluation. In Proceedings of the IEEE conference on computer vision and pattern recognition (pp. 4566-4575).
 
 Hodosh, M., Young, P., & Hockenmaier, J. (2013). Framing image description as a ranking task: Data, models, and evaluation metrics. Journal of Artificial Intelligence Research, 47, 853-899.
