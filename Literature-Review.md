@@ -1,4 +1,31 @@
-Through the process of reviewing works of literature articles, I hope to gain a better understanding of knowing what current algorithms are in place to study images, techniques used to increase the efficiency of image analyzing algorithms, and even processes that can refine the dataset before an algorithm is used.
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset "UTF-8">
+</head>
+
+<body>
+<p> Through the process of reviewing works of literature articles, I hope to gain a better understanding of knowing what current algorithms are in place to study images, techniques used to increase the efficiency of image analyzing algorithms, and even processes that can refine the dataset before an algorithm is used. </p>
+
+<h2></h2>
+<p/> </p>
+
+<h2></h2>
+<p/> </p>
+
+<h2></h2>
+<p/> </p>
+
+<h2></h2>
+<p/> </p>
+
+<h2></h2>
+<p/> </p>
+
+</body>
+</html>
+
+
 
 ## [Article 1 - CIDEr: Consensus-Based Image Description Evaluation](https://github.com/davidlamcanada/Ryerson-CKME136/blob/1e1c3292c025414b203227e3ba0cfeba76f93d3b/Articles/Article-1.pdf)
 
