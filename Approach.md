@@ -10,6 +10,15 @@
 <p> The dataset those do not appear to be available anymore on the original website. This dataset is also available on <a href=https://data.world/crowdflower/image-descriptions> Data.World's Website. </a> </p>
 <p> In this step, I have obtained the raw data which was downloaded from the website and opened with excel. Due to the vagueness and simplicity of the data set, I was completely confused about how to move further. Fortunately, I was able to find a glossary of terms that are commonly used in figure eight. The descriptions used in this table are from my interpretation and extraction from the website. </p>
 
+<h1> Step 2: Data Exploration & Feature Selection </h1>
+
+<h1> Step 3: Feature Selection </h1>
+
+<h1> Step 4: Build Models </h1>
+<p> For this step, I will be using 3 models to run my revised data set. These models are linear regression, decision tree, and Naïve Bayes. I will be running these models by using python in juypter notebook. The coding for these models can be found online I have including the citation under the work cited section of my report. I will evaluate each model’s effectiveness, efficiency, and stability. I will also be finding additional methods in python to improve them further. Further detail will be provided in the Initial result and code part of my project. </p>
+
+<h1> Step 5: Summary and Conclusion </h1>
+<p> Once the analysis of these models has been completed, we can do a summary and concluded if our initial hypothesis matches the results. Further detail will be provided in the final project. </p>
 
 </body>
 </html>
@@ -20,7 +29,7 @@
 
 
 
-# Step 2: Data Exploration & Feature Selection
+
 ## 2.1 Reviewing Variables
 ### 1. Version 1 – Raw Data
 * I had selected Jupyter notebook with python coding as my main way to showcase my code, visuals, and results. Before uploading the dataset into the Jupyter notebook I attempted to check one of the image links. Upon discovery, I noticed that the link was broken and decide to proceed as Jupyter notebook may be able to pull the images.
@@ -43,7 +52,7 @@
 * From **Image** to **Image** – no changes made
 * From **Tag** renamed to **Phrases** – when viewing the data set, I noticed that some of the tags were not real words some words were gibberish e.g. ‰ÛÏcarrodecombate‰Û
 
-Step 3: Feature Selection
+
 * **Unit Id** – is an important variable because it is used to determine each unique value in a data set
 * **Trusted Judgment** – is not as important as the 4 other variables but may be useful in determining the likeness a contributor will deem the image and pair matches. The higher the number of trusted judgements the increase likelihood of contributor confirming the pair 
 * **Response** – is important variable to keep in the data set because contains yes or no responses made by the contributor
@@ -51,11 +60,9 @@ Step 3: Feature Selection
 * **Image** – is important variable to keep in the data set because contains the images used to determine response made by a contributor 
 * **Phrase** – is important variable to keep in the data set because contains the phrases used to determine response made by a contributor 
 
-## Step 4: Build Models
-For this step, I will be using 3 models to run my revised data set. These models are linear regression, decision tree, and Naïve Bayes. I will be running these models by using python in juypter notebook. The coding for these models can be found online I have including the citation under the work cited section of my report. I will evaluate each model’s effectiveness, efficiency, and stability. I will also be finding additional methods in python to improve them further. Further detail will be provided in the Initial result and code part of my project.
 
-## Step 5: Summary and Conclusion
-Once the analysis of these models has been completed, we can do a summary and concluded if our initial hypothesis matches the results. Further detail will be provided in the final project.
+
+
 
 
 
