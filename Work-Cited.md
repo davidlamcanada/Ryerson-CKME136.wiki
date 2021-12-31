@@ -12,11 +12,11 @@
 
 <p> Elliott, D., & Keller, F. (2014, June). Comparing automatic evaluation measures for image description. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers) (pp. 452-457). </p>
 
-<p> “Data For Everyone.” Figure Eight, <a href=www.figure-eight.com/data-for-everyone/> www.figure-eight.com/data-for-everyone/. </a> </p>
+<p> “Data For Everyone.” Figure Eight, <a href="www.figure-eight.com/data-for-everyone"> www.figure-eight.com/data-for-everyone/. </a> </p>
 
-<p> “Glossary of Terms.” Figure Eight Success Center, <a href=success.figure-eight.com/hc/en-us/articles/202703305-Glossary-of-Terms> success.figure-eight.com/hc/en-us/articles/202703305-Glossary-of-Terms. </a> </p>
+<p> “Glossary of Terms.” Figure Eight Success Center, <a href="success.figure-eight.com/hc/en-us/articles/202703305-Glossary-of-Terms"> success.figure-eight.com/hc/en-us/articles/202703305-Glossary-of-Terms. </a> </p>
 
-<p> “Image Descriptions - Dataset by Crowdflower.” Data.world, 21 Nov. 2016, <a href=data.world/crowdflower/image-descriptions/workspace/data-dictionary> data.world/crowdflower/image-descriptions/workspace/data-dictionary </a> </p>
+<p> “Image Descriptions - Dataset by Crowdflower.” Data.world, 21 Nov. 2016, <a href="data.world/crowdflower/image-descriptions/workspace/data-dictionary"> data.world/crowdflower/image-descriptions/workspace/data-dictionary </a> </p>
 
 <body>
 <html>
