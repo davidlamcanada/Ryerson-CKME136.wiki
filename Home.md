@@ -20,7 +20,7 @@
 
 <h2> Data </h2>
 <p> The dataset topic is image descriptions. This dataset consists of a set of images, matched words, and a confidence score for each matched pair. Contributors are given a set of pictures and words and ask to figure out whether if the two pairs are relevant to each other. If they match, they give a score. The confidence score shows how likely the contributor matched the image with the word. </p>
-<p> The image descriptions dataset is downloaded from <a href=https://www.figure-eight.com/data-for-everyone> Figure Eight's Website.</a> Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited, and changes were indicated if made. Figure Eight (Crowd Flower) collected the data. The dataset is no longer available on the original website. This dataset can also be downloaded from <a href=https://data.world/crowdflower/image-descriptions> Data.World's Website.</a> </p>
+<p> The image descriptions dataset is downloaded from <a href="https://www.figure-eight.com/data-for-everyone"> Figure Eight's Website.</a> Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited, and changes were indicated if made. Figure Eight (Crowd Flower) collected the data. The dataset is no longer available on the original website. This dataset can also be downloaded from <a href="https://data.world/crowdflower/image-descriptions"> Data.World's Website.</a> </p>
 
 <h2> Techniques </h2>
 <p> I will be researching and downloading relevant python packages to conduct a classification algorithm and showcase my research and findings. </p>
