@@ -5,9 +5,9 @@
 <body>
 <h1> Step 1: Data Collection </h1>
 <p> Download the dataset from the website: </p>
-<p> The image descriptions data set can be obtained from <a href=https://www.figure-eight.com/data-for-everyone/> Figure Eight's Website. </a> Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made. </p>
+<p> The image descriptions data set can be obtained from <a href="https://www.figure-eight.com/data-for-everyone/"> Figure Eight's Website. </a> Based on the Creative Commons Attribution 4.0 International License this data is free to be shared and transformed as long as the author is credited and changes were indicated if made. </p>
 <p> Crowdflower collected this dataset on March 30, 2011. They obtained this dataset by asking individuals to partake in a survey. In the survey, the researchers provided these individuals with a group of images and asked if a given word matches the explains the image well.</p>
-<p> The dataset those do not appear to be available anymore on the original website. This dataset is also available on <a href=https://data.world/crowdflower/image-descriptions> Data.World's Website. </a> </p>
+<p> The dataset those do not appear to be available anymore on the original website. This dataset is also available on <a href="https://data.world/crowdflower/image-descriptions"> Data.World's Website. </a> </p>
 <p> In this step, I have obtained the raw data which was downloaded from the website and opened with excel. Due to the vagueness and simplicity of the data set, I was completely confused about how to move further. Fortunately, I was able to find a glossary of terms that are commonly used in figure eight. The descriptions used in this table are from my interpretation and extraction from the website. </p>
 
 <h1> Step 2: Data Exploration & Feature Selection </h1>
